@@ -1,0 +1,254 @@
+[
+  {
+    "_id": 32,
+    "quotation_id": 12,
+    "product_id": 101,
+    "qty": 24,
+    "rate": 6161.09,
+    "tax_rate": 18,
+    "amount": 147870.31
+  },
+  {
+    "_id": 33,
+    "quotation_id": 12,
+    "product_id": 108,
+    "qty": 22,
+    "rate": 54557.56,
+    "tax_rate": 18,
+    "amount": 1200272.13
+  },
+  {
+    "_id": 34,
+    "quotation_id": 12,
+    "product_id": 115,
+    "qty": 51,
+    "rate": 28678.16,
+    "tax_rate": 12,
+    "amount": 1462567.9
+  },
+  {
+    "_id": 35,
+    "quotation_id": 13,
+    "product_id": 106,
+    "qty": 46,
+    "rate": 31747.5,
+    "tax_rate": 18,
+    "amount": 1460380.02
+  },
+  {
+    "_id": 36,
+    "quotation_id": 13,
+    "product_id": 113,
+    "qty": 38,
+    "rate": 35803.71,
+    "tax_rate": 18,
+    "amount": 1360544.3
+  },
+  {
+    "_id": 37,
+    "quotation_id": 13,
+    "product_id": 120,
+    "qty": 21,
+    "rate": 30616.21,
+    "tax_rate": 12,
+    "amount": 642937.09
+  },
+  {
+    "_id": 38,
+    "quotation_id": 14,
+    "product_id": 111,
+    "qty": 47,
+    "rate": 3403,
+    "tax_rate": 18,
+    "amount": 159934.36
+  },
+  {
+    "_id": 39,
+    "quotation_id": 14,
+    "product_id": 118,
+    "qty": 11,
+    "rate": 12072.35,
+    "tax_rate": 18,
+    "amount": 132795.02
+  },
+  {
+    "_id": 40,
+    "quotation_id": 15,
+    "product_id": 116,
+    "qty": 27,
+    "rate": 41504.15,
+    "tax_rate": 18,
+    "amount": 1120617.86
+  },
+  {
+    "_id": 41,
+    "quotation_id": 15,
+    "product_id": 123,
+    "qty": 31,
+    "rate": 9504.33,
+    "tax_rate": 18,
+    "amount": 294646.68
+  },
+  {
+    "_id": 42,
+    "quotation_id": 15,
+    "product_id": 130,
+    "qty": 56,
+    "rate": 24552.23,
+    "tax_rate": 12,
+    "amount": 1374923.22
+  },
+  {
+    "_id": 43,
+    "quotation_id": 15,
+    "product_id": 137,
+    "qty": 25,
+    "rate": 57577.93,
+    "tax_rate": 18,
+    "amount": 1439449.91
+  },
+  {
+    "_id": 44,
+    "quotation_id": 16,
+    "product_id": 121,
+    "qty": 14,
+    "rate": 46517.35,
+    "tax_rate": 18,
+    "amount": 651241.24
+  },
+  {
+    "_id": 45,
+    "quotation_id": 16,
+    "product_id": 128,
+    "qty": 29,
+    "rate": 31219.62,
+    "tax_rate": 18,
+    "amount": 905378.94
+  },
+  {
+    "_id": 46,
+    "quotation_id": 16,
+    "product_id": 135,
+    "qty": 14,
+    "rate": 2777.18,
+    "tax_rate": 12,
+    "amount": 38884.67
+  },
+  {
+    "_id": 47,
+    "quotation_id": 17,
+    "product_id": 126,
+    "qty": 41,
+    "rate": 24871.78,
+    "tax_rate": 18,
+    "amount": 1019740.49
+  },
+  {
+    "_id": 48,
+    "quotation_id": 17,
+    "product_id": 133,
+    "qty": 50,
+    "rate": 40654.23,
+    "tax_rate": 18,
+    "amount": 2032714.82
+  },
+  {
+    "_id": 49,
+    "quotation_id": 17,
+    "product_id": 140,
+    "qty": 51,
+    "rate": 45706.44,
+    "tax_rate": 12,
+    "amount": 2331020.97
+  },
+  {
+    "_id": 50,
+    "quotation_id": 18,
+    "product_id": 131,
+    "qty": 29,
+    "rate": 52850.25,
+    "tax_rate": 18,
+    "amount": 1532655.59
+  },
+  {
+    "_id": 51,
+    "quotation_id": 18,
+    "product_id": 138,
+    "qty": 16,
+    "rate": 51471.62,
+    "tax_rate": 18,
+    "amount": 823546.75
+  },
+  {
+    "_id": 52,
+    "quotation_id": 18,
+    "product_id": 145,
+    "qty": 47,
+    "rate": 33201.66,
+    "tax_rate": 12,
+    "amount": 1560489.64
+  },
+  {
+    "_id": 53,
+    "quotation_id": 19,
+    "product_id": 136,
+    "qty": 16,
+    "rate": 6223.34,
+    "tax_rate": 18,
+    "amount": 99568.46
+  },
+  {
+    "_id": 54,
+    "quotation_id": 19,
+    "product_id": 143,
+    "qty": 16,
+    "rate": 47190.48,
+    "tax_rate": 18,
+    "amount": 755044.36
+  },
+  {
+    "_id": 55,
+    "quotation_id": 19,
+    "product_id": 150,
+    "qty": 25,
+    "rate": 2274.2,
+    "tax_rate": 12,
+    "amount": 56855.83
+  },
+  {
+    "_id": 56,
+    "quotation_id": 20,
+    "product_id": 141,
+    "qty": 35,
+    "rate": 58184.66,
+    "tax_rate": 18,
+    "amount": 2036449.82
+  },
+  {
+    "_id": 57,
+    "quotation_id": 20,
+    "product_id": 148,
+    "qty": 48,
+    "rate": 30885.13,
+    "tax_rate": 18,
+    "amount": 1482490.39
+  },
+  {
+    "_id": 58,
+    "quotation_id": 20,
+    "product_id": 105,
+    "qty": 16,
+    "rate": 39862.41,
+    "tax_rate": 12,
+    "amount": 637795.24
+  },
+  {
+    "_id": 59,
+    "quotation_id": 21,
+    "product_id": 124,
+    "qty": 1,
+    "rate": 12450,
+    "tax_rate": 5,
+    "amount": 12450
+  }
+]

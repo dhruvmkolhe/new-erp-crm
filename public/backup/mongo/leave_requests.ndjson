@@ -1,0 +1,16 @@
+{"_id":17,"employee_id":25,"leave_type":"annual","start_date":"2026-11-18","end_date":"2026-10-11","days":4,"status":"approved","reason":"Family function","applied_on":"2026-09-30"}
+{"_id":18,"employee_id":26,"leave_type":"sick","start_date":"2026-11-07","end_date":"2026-11-18","days":3,"status":"approved","reason":"Medical appointment","applied_on":"2026-10-02"}
+{"_id":19,"employee_id":27,"leave_type":"casual","start_date":"2026-10-04","end_date":"2026-11-18","days":2,"status":"pending","reason":"Personal work","applied_on":"2026-10-11"}
+{"_id":20,"employee_id":28,"leave_type":"unpaid","start_date":"2026-10-27","end_date":"2026-10-16","days":3,"status":"rejected","reason":"Vacation","applied_on":"2026-11-13"}
+{"_id":21,"employee_id":29,"leave_type":"compensatory","start_date":"2026-11-14","end_date":"2026-10-06","days":4,"status":"approved","reason":"Child care","applied_on":"2026-11-03"}
+{"_id":22,"employee_id":30,"leave_type":"annual","start_date":"2026-11-09","end_date":"2026-11-11","days":3,"status":"approved","reason":"Family function","applied_on":"2026-10-31"}
+{"_id":23,"employee_id":31,"leave_type":"sick","start_date":"2026-10-26","end_date":"2026-11-05","days":3,"status":"pending","reason":"Medical appointment","applied_on":"2026-11-09"}
+{"_id":24,"employee_id":32,"leave_type":"casual","start_date":"2026-10-27","end_date":"2026-11-07","days":4,"status":"rejected","reason":"Personal work","applied_on":"2026-09-29"}
+{"_id":25,"employee_id":33,"leave_type":"unpaid","start_date":"2026-12-01","end_date":"2026-10-16","days":1,"status":"approved","reason":"Vacation","applied_on":"2026-11-10"}
+{"_id":26,"employee_id":34,"leave_type":"compensatory","start_date":"2026-11-03","end_date":"2026-10-09","days":2,"status":"approved","reason":"Child care","applied_on":"2026-11-25"}
+{"_id":27,"employee_id":35,"leave_type":"annual","start_date":"2026-10-29","end_date":"2026-10-20","days":5,"status":"pending","reason":"Family function","applied_on":"2026-09-24"}
+{"_id":28,"employee_id":36,"leave_type":"sick","start_date":"2026-12-06","end_date":"2026-11-27","days":4,"status":"rejected","reason":"Medical appointment","applied_on":"2026-10-22"}
+{"_id":29,"employee_id":37,"leave_type":"casual","start_date":"2026-11-16","end_date":"2026-10-26","days":3,"status":"approved","reason":"Personal work","applied_on":"2026-10-09"}
+{"_id":30,"employee_id":38,"leave_type":"unpaid","start_date":"2026-10-05","end_date":"2026-11-01","days":3,"status":"approved","reason":"Vacation","applied_on":"2026-10-12"}
+{"_id":31,"employee_id":39,"leave_type":"compensatory","start_date":"2026-09-29","end_date":"2026-10-22","days":1,"status":"pending","reason":"Child care","applied_on":"2026-10-19"}
+{"_id":32,"employee_id":40,"leave_type":"annual","start_date":"2026-10-17","end_date":"2026-11-05","days":1,"status":"rejected","reason":"Family function","applied_on":"2026-11-21"}

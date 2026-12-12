@@ -1,0 +1,5 @@
+{"_id":11,"email":"admin@vertexerp.com","name":"Ananya Sharma","role":"admin","title":"Administrator","active":true,"created_at":"2026-11-30T23:30:00.000Z"}
+{"_id":12,"email":"manager@vertexerp.com","name":"Vikram Singh","role":"manager","title":"Plant Manager","active":true,"created_at":"2026-11-30T23:33:00.000Z"}
+{"_id":13,"email":"accountant@vertexerp.com","name":"Divya Nair","role":"accountant","title":"Senior Accountant","active":true,"created_at":"2026-11-30T23:36:00.000Z"}
+{"_id":14,"email":"warehouse@vertexerp.com","name":"Rohit Bansal","role":"warehouse","title":"Warehouse Supervisor","active":true,"created_at":"2026-11-30T23:39:00.000Z"}
+{"_id":15,"email":"sales@vertexerp.com","name":"Arjun Mehta","role":"sales","title":"Regional Sales Manager","active":true,"created_at":"2026-11-30T23:42:00.000Z"}

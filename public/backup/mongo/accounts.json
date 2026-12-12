@@ -1,0 +1,382 @@
+[
+  {
+    "_id": 77,
+    "code": "1000",
+    "name": "Cash and Bank",
+    "type": "asset",
+    "group_name": "Current Assets",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 78,
+    "code": "1010",
+    "name": "Petty Cash",
+    "type": "asset",
+    "group_name": "Current Assets",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 79,
+    "code": "1100",
+    "name": "Accounts Receivable",
+    "type": "asset",
+    "group_name": "Current Assets",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 80,
+    "code": "1200",
+    "name": "Inventory",
+    "type": "asset",
+    "group_name": "Current Assets",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 81,
+    "code": "1210",
+    "name": "Raw Material Stock",
+    "type": "asset",
+    "group_name": "Current Assets",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 82,
+    "code": "1300",
+    "name": "Work In Progress",
+    "type": "asset",
+    "group_name": "Current Assets",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 83,
+    "code": "1400",
+    "name": "Prepaid Expenses",
+    "type": "asset",
+    "group_name": "Current Assets",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 84,
+    "code": "1500",
+    "name": "Fixed Assets",
+    "type": "asset",
+    "group_name": "Non Current Assets",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 85,
+    "code": "1590",
+    "name": "Accumulated Depreciation",
+    "type": "asset",
+    "group_name": "Non Current Assets",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 86,
+    "code": "2000",
+    "name": "Accounts Payable",
+    "type": "liability",
+    "group_name": "Current Liabilities",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 87,
+    "code": "2100",
+    "name": "Accrued Expenses",
+    "type": "liability",
+    "group_name": "Current Liabilities",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 88,
+    "code": "2200",
+    "name": "Tax Payable",
+    "type": "liability",
+    "group_name": "Current Liabilities",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 89,
+    "code": "2300",
+    "name": "Salaries Payable",
+    "type": "liability",
+    "group_name": "Current Liabilities",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 90,
+    "code": "2400",
+    "name": "Loans Payable",
+    "type": "liability",
+    "group_name": "Non Current Liabilities",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 91,
+    "code": "3000",
+    "name": "Share Capital",
+    "type": "equity",
+    "group_name": "Equity",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 92,
+    "code": "3100",
+    "name": "Retained Earnings",
+    "type": "equity",
+    "group_name": "Equity",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 93,
+    "code": "3200",
+    "name": "Current Year Earnings",
+    "type": "equity",
+    "group_name": "Equity",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 94,
+    "code": "4000",
+    "name": "Sales Revenue",
+    "type": "income",
+    "group_name": "Operating Income",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 95,
+    "code": "4010",
+    "name": "Service Revenue",
+    "type": "income",
+    "group_name": "Operating Income",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 96,
+    "code": "4100",
+    "name": "Other Income",
+    "type": "income",
+    "group_name": "Other Income",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 97,
+    "code": "5000",
+    "name": "Cost of Goods Sold",
+    "type": "expense",
+    "group_name": "Operating Expenses",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 98,
+    "code": "5100",
+    "name": "Purchase Consumables",
+    "type": "expense",
+    "group_name": "Operating Expenses",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 99,
+    "code": "5200",
+    "name": "Freight & Logistics",
+    "type": "expense",
+    "group_name": "Operating Expenses",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 100,
+    "code": "5300",
+    "name": "Warehouse Rent",
+    "type": "expense",
+    "group_name": "Operating Expenses",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 101,
+    "code": "5400",
+    "name": "Utilities",
+    "type": "expense",
+    "group_name": "Operating Expenses",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 102,
+    "code": "5500",
+    "name": "Salaries & Wages",
+    "type": "expense",
+    "group_name": "Personnel",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 103,
+    "code": "5510",
+    "name": "Payroll Taxes",
+    "type": "expense",
+    "group_name": "Personnel",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 104,
+    "code": "5520",
+    "name": "Employee Benefits",
+    "type": "expense",
+    "group_name": "Personnel",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 105,
+    "code": "5600",
+    "name": "Marketing & Sales",
+    "type": "expense",
+    "group_name": "Selling Expenses",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 106,
+    "code": "5610",
+    "name": "Travel & Conveyance",
+    "type": "expense",
+    "group_name": "Selling Expenses",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 107,
+    "code": "5700",
+    "name": "Professional Fees",
+    "type": "expense",
+    "group_name": "Administrative",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 108,
+    "code": "5710",
+    "name": "Office & IT",
+    "type": "expense",
+    "group_name": "Administrative",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 109,
+    "code": "5720",
+    "name": "Insurance",
+    "type": "expense",
+    "group_name": "Administrative",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 110,
+    "code": "5730",
+    "name": "Repairs & Maintenance",
+    "type": "expense",
+    "group_name": "Administrative",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 111,
+    "code": "5800",
+    "name": "Depreciation",
+    "type": "expense",
+    "group_name": "Non Cash Expenses",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 112,
+    "code": "5900",
+    "name": "Interest Expense",
+    "type": "expense",
+    "group_name": "Finance Costs",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 113,
+    "code": "4000-D",
+    "name": "Sales Discounts",
+    "type": "expense",
+    "group_name": "Operating Expenses",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  },
+  {
+    "_id": 114,
+    "code": "4100-D",
+    "name": "Returns & Allowances",
+    "type": "expense",
+    "group_name": "Operating Expenses",
+    "is_system": true,
+    "active": true,
+    "created_at": "2026-12-08T15:40:13.878+00:00"
+  }
+]

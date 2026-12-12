@@ -1,0 +1,1676 @@
+[
+  {
+    "_id": 217,
+    "journal_id": 83,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 317760.52,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 218,
+    "journal_id": 84,
+    "account_id": 79,
+    "debit": 455831.85,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 219,
+    "journal_id": 84,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 409771,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 220,
+    "journal_id": 84,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 46060.85,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 221,
+    "journal_id": 85,
+    "account_id": 79,
+    "debit": 3388618.59,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 222,
+    "journal_id": 85,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 2889313,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 223,
+    "journal_id": 85,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 499305.59,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 224,
+    "journal_id": 86,
+    "account_id": 77,
+    "debit": 3388618.59,
+    "credit": 0,
+    "description": "Bank receipt",
+    "partner": null
+  },
+  {
+    "_id": 225,
+    "journal_id": 86,
+    "account_id": 79,
+    "debit": 0,
+    "credit": 3388618.59,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 226,
+    "journal_id": 87,
+    "account_id": 79,
+    "debit": 2472915.28,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 227,
+    "journal_id": 87,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 2109196,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 228,
+    "journal_id": 87,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 363719.28,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 229,
+    "journal_id": 88,
+    "account_id": 77,
+    "debit": 2472915.28,
+    "credit": 0,
+    "description": "Bank receipt",
+    "partner": null
+  },
+  {
+    "_id": 231,
+    "journal_id": 89,
+    "account_id": 79,
+    "debit": 5161844.7,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 232,
+    "journal_id": 89,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 4488225,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 233,
+    "journal_id": 89,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 673619.7,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 234,
+    "journal_id": 90,
+    "account_id": 79,
+    "debit": 1224054.12,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 235,
+    "journal_id": 90,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 1037334,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 236,
+    "journal_id": 90,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 186720.12,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 237,
+    "journal_id": 91,
+    "account_id": 77,
+    "debit": 489621.98,
+    "credit": 0,
+    "description": "Bank receipt",
+    "partner": null
+  },
+  {
+    "_id": 238,
+    "journal_id": 91,
+    "account_id": 79,
+    "debit": 0,
+    "credit": 489621.98,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 239,
+    "journal_id": 92,
+    "account_id": 79,
+    "debit": 2783597.56,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 240,
+    "journal_id": 92,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 2489668,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 241,
+    "journal_id": 92,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 293929.56,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 242,
+    "journal_id": 93,
+    "account_id": 79,
+    "debit": 2077455.14,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 243,
+    "journal_id": 93,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 1793132,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 244,
+    "journal_id": 93,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 284323.14,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 245,
+    "journal_id": 94,
+    "account_id": 79,
+    "debit": 4502291.84,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 246,
+    "journal_id": 94,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 3822233,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 248,
+    "journal_id": 95,
+    "account_id": 77,
+    "debit": 4502291.84,
+    "credit": 0,
+    "description": "Bank receipt",
+    "partner": null
+  },
+  {
+    "_id": 249,
+    "journal_id": 95,
+    "account_id": 79,
+    "debit": 0,
+    "credit": 4502291.84,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 250,
+    "journal_id": 96,
+    "account_id": 79,
+    "debit": 1891329.3,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 251,
+    "journal_id": 96,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 1742585,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 252,
+    "journal_id": 96,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 148744.3,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 253,
+    "journal_id": 97,
+    "account_id": 77,
+    "debit": 1891329.3,
+    "credit": 0,
+    "description": "Bank receipt",
+    "partner": null
+  },
+  {
+    "_id": 254,
+    "journal_id": 97,
+    "account_id": 79,
+    "debit": 0,
+    "credit": 1891329.3,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 255,
+    "journal_id": 98,
+    "account_id": 97,
+    "debit": 182484.63,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 256,
+    "journal_id": 98,
+    "account_id": 88,
+    "debit": 32847.25,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 257,
+    "journal_id": 98,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 215331.88,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 258,
+    "journal_id": 99,
+    "account_id": 97,
+    "debit": 1272390,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 259,
+    "journal_id": 99,
+    "account_id": 88,
+    "debit": 152686.8,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 260,
+    "journal_id": 99,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 1425076.8,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 262,
+    "journal_id": 100,
+    "account_id": 88,
+    "debit": 53925.93,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 263,
+    "journal_id": 100,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 952981.1,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 264,
+    "journal_id": 101,
+    "account_id": 97,
+    "debit": 6447399.33,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 265,
+    "journal_id": 101,
+    "account_id": 88,
+    "debit": 1096965.35,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 266,
+    "journal_id": 101,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 7544364.68,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 267,
+    "journal_id": 102,
+    "account_id": 97,
+    "debit": 3842614.48,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 268,
+    "journal_id": 102,
+    "account_id": 88,
+    "debit": 691670.54,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 269,
+    "journal_id": 102,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 4534285.02,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 270,
+    "journal_id": 103,
+    "account_id": 97,
+    "debit": 3310481.56,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 271,
+    "journal_id": 103,
+    "account_id": 88,
+    "debit": 595886.88,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 272,
+    "journal_id": 103,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 3906368.44,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 274,
+    "journal_id": 104,
+    "account_id": 88,
+    "debit": 340202.06,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 275,
+    "journal_id": 104,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 3175219.78,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 276,
+    "journal_id": 105,
+    "account_id": 97,
+    "debit": 7099099.56,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 277,
+    "journal_id": 105,
+    "account_id": 88,
+    "debit": 614053.09,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 278,
+    "journal_id": 105,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 7713152.65,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 279,
+    "journal_id": 106,
+    "account_id": 97,
+    "debit": 2788184.14,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 280,
+    "journal_id": 106,
+    "account_id": 88,
+    "debit": 460474.04,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 281,
+    "journal_id": 106,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 3248658.18,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 282,
+    "journal_id": 107,
+    "account_id": 97,
+    "debit": 449516.38,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 283,
+    "journal_id": 107,
+    "account_id": 88,
+    "debit": 80912.55,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 284,
+    "journal_id": 107,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 530428.93,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 286,
+    "journal_id": 108,
+    "account_id": 88,
+    "debit": 669862.29,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 287,
+    "journal_id": 108,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 4391320.01,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 288,
+    "journal_id": 109,
+    "account_id": 102,
+    "debit": 20335000,
+    "credit": 0,
+    "description": "Salaries & wages",
+    "partner": null
+  },
+  {
+    "_id": 289,
+    "journal_id": 109,
+    "account_id": 89,
+    "debit": 0,
+    "credit": 20335000,
+    "description": "Salaries payable",
+    "partner": null
+  },
+  {
+    "_id": 290,
+    "journal_id": 110,
+    "account_id": 111,
+    "debit": 4000600,
+    "credit": 0,
+    "description": "Depreciation expense",
+    "partner": null
+  },
+  {
+    "_id": 291,
+    "journal_id": 110,
+    "account_id": 85,
+    "debit": 0,
+    "credit": 4000600,
+    "description": "Accumulated depreciation",
+    "partner": null
+  },
+  {
+    "_id": 292,
+    "journal_id": 111,
+    "account_id": 100,
+    "debit": 8009500,
+    "credit": 0,
+    "description": "Warehouse rent",
+    "partner": null
+  },
+  {
+    "_id": 293,
+    "journal_id": 111,
+    "account_id": 87,
+    "debit": 0,
+    "credit": 8009500,
+    "description": "Accrued expenses",
+    "partner": null
+  },
+  {
+    "_id": 294,
+    "journal_id": 112,
+    "account_id": 112,
+    "debit": 1776200,
+    "credit": 0,
+    "description": "Interest expense",
+    "partner": null
+  },
+  {
+    "_id": 295,
+    "journal_id": 112,
+    "account_id": 90,
+    "debit": 0,
+    "credit": 1776200,
+    "description": "Loan payable",
+    "partner": null
+  },
+  {
+    "_id": 296,
+    "journal_id": 113,
+    "account_id": 83,
+    "debit": 1037500,
+    "credit": 0,
+    "description": "Prepaid expenses",
+    "partner": null
+  },
+  {
+    "_id": 297,
+    "journal_id": 113,
+    "account_id": 87,
+    "debit": 0,
+    "credit": 1037500,
+    "description": "Accrued expenses",
+    "partner": null
+  },
+  {
+    "_id": 298,
+    "journal_id": 114,
+    "account_id": 79,
+    "debit": 2153617.6,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 299,
+    "journal_id": 114,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 1839280,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 300,
+    "journal_id": 114,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 314337.6,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 301,
+    "journal_id": 115,
+    "account_id": 79,
+    "debit": 846216.54,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 302,
+    "journal_id": 115,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 796302,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 304,
+    "journal_id": 116,
+    "account_id": 79,
+    "debit": 2474611.8,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 305,
+    "journal_id": 116,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 2127705,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 306,
+    "journal_id": 116,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 346906.8,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 307,
+    "journal_id": 117,
+    "account_id": 79,
+    "debit": 2631525.79,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 308,
+    "journal_id": 117,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 2332715,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 309,
+    "journal_id": 117,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 298810.79,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 310,
+    "journal_id": 118,
+    "account_id": 77,
+    "debit": 2631525.79,
+    "credit": 0,
+    "description": "Bank receipt",
+    "partner": null
+  },
+  {
+    "_id": 311,
+    "journal_id": 118,
+    "account_id": 79,
+    "debit": 0,
+    "credit": 2631525.79,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 312,
+    "journal_id": 119,
+    "account_id": 79,
+    "debit": 503388.36,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 313,
+    "journal_id": 119,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 463140,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 314,
+    "journal_id": 119,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 40248.36,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 315,
+    "journal_id": 120,
+    "account_id": 77,
+    "debit": 503388.36,
+    "credit": 0,
+    "description": "Bank receipt",
+    "partner": null
+  },
+  {
+    "_id": 316,
+    "journal_id": 120,
+    "account_id": 79,
+    "debit": 0,
+    "credit": 503388.36,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 317,
+    "journal_id": 121,
+    "account_id": 79,
+    "debit": 1948055.65,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 318,
+    "journal_id": 121,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 1804835,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 319,
+    "journal_id": 121,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 143220.65,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 321,
+    "journal_id": 122,
+    "account_id": 79,
+    "debit": 0,
+    "credit": 1948055.65,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 322,
+    "journal_id": 123,
+    "account_id": 79,
+    "debit": 1083848.86,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 323,
+    "journal_id": 123,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 999569,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 324,
+    "journal_id": 123,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 84279.86,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 325,
+    "journal_id": 124,
+    "account_id": 77,
+    "debit": 1083848.86,
+    "credit": 0,
+    "description": "Bank receipt",
+    "partner": null
+  },
+  {
+    "_id": 326,
+    "journal_id": 124,
+    "account_id": 79,
+    "debit": 0,
+    "credit": 1083848.86,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 327,
+    "journal_id": 125,
+    "account_id": 79,
+    "debit": 894132.44,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 328,
+    "journal_id": 125,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 790658,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 329,
+    "journal_id": 125,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 103474.44,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 330,
+    "journal_id": 126,
+    "account_id": 77,
+    "debit": 894132.44,
+    "credit": 0,
+    "description": "Bank receipt",
+    "partner": null
+  },
+  {
+    "_id": 331,
+    "journal_id": 126,
+    "account_id": 79,
+    "debit": 0,
+    "credit": 894132.44,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 332,
+    "journal_id": 127,
+    "account_id": 79,
+    "debit": 1594539.56,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 333,
+    "journal_id": 127,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 1376057,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 334,
+    "journal_id": 127,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 218482.56,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 335,
+    "journal_id": 128,
+    "account_id": 77,
+    "debit": 1594539.56,
+    "credit": 0,
+    "description": "Bank receipt",
+    "partner": null
+  },
+  {
+    "_id": 336,
+    "journal_id": 128,
+    "account_id": 79,
+    "debit": 0,
+    "credit": 1594539.56,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 216,
+    "journal_id": 83,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 1940374,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 230,
+    "journal_id": 88,
+    "account_id": 79,
+    "debit": 0,
+    "credit": 2472915.28,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 247,
+    "journal_id": 94,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 680058.84,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 261,
+    "journal_id": 100,
+    "account_id": 97,
+    "debit": 899055.17,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 273,
+    "journal_id": 104,
+    "account_id": 97,
+    "debit": 2835017.72,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 285,
+    "journal_id": 108,
+    "account_id": 97,
+    "debit": 3721457.72,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 303,
+    "journal_id": 115,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 49914.54,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 320,
+    "journal_id": 122,
+    "account_id": 77,
+    "debit": 1948055.65,
+    "credit": 0,
+    "description": "Bank receipt",
+    "partner": null
+  },
+  {
+    "_id": 337,
+    "journal_id": 129,
+    "account_id": 79,
+    "debit": 2265402,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 338,
+    "journal_id": 129,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 1967100,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 339,
+    "journal_id": 129,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 298302,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 340,
+    "journal_id": 130,
+    "account_id": 77,
+    "debit": 2265402,
+    "credit": 0,
+    "description": "Bank receipt",
+    "partner": null
+  },
+  {
+    "_id": 341,
+    "journal_id": 130,
+    "account_id": 79,
+    "debit": 0,
+    "credit": 2265402,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 342,
+    "journal_id": 131,
+    "account_id": 97,
+    "debit": 2388630.44,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 343,
+    "journal_id": 131,
+    "account_id": 88,
+    "debit": 368517.51,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 344,
+    "journal_id": 131,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 2757147.95,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 345,
+    "journal_id": 132,
+    "account_id": 97,
+    "debit": 1345363.6,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 346,
+    "journal_id": 132,
+    "account_id": 88,
+    "debit": 207065.91,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 347,
+    "journal_id": 132,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 1552429.51,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 348,
+    "journal_id": 133,
+    "account_id": 97,
+    "debit": 496499.36,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 349,
+    "journal_id": 133,
+    "account_id": 88,
+    "debit": 85856.03,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 350,
+    "journal_id": 133,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 582355.39,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 351,
+    "journal_id": 134,
+    "account_id": 86,
+    "debit": 582355.39,
+    "credit": 0,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 352,
+    "journal_id": 134,
+    "account_id": 77,
+    "debit": 0,
+    "credit": 582355.39,
+    "description": "Bank outflow",
+    "partner": null
+  },
+  {
+    "_id": 353,
+    "journal_id": 135,
+    "account_id": 97,
+    "debit": 2648593.08,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 354,
+    "journal_id": 135,
+    "account_id": 88,
+    "debit": 476747.02,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 355,
+    "journal_id": 135,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 3125340.1,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 356,
+    "journal_id": 136,
+    "account_id": 86,
+    "debit": 3125340.1,
+    "credit": 0,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 357,
+    "journal_id": 136,
+    "account_id": 77,
+    "debit": 0,
+    "credit": 3125340.1,
+    "description": "Bank outflow",
+    "partner": null
+  },
+  {
+    "_id": 358,
+    "journal_id": 137,
+    "account_id": 97,
+    "debit": 1830150,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 359,
+    "journal_id": 137,
+    "account_id": 88,
+    "debit": 311857.56,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 360,
+    "journal_id": 137,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 2142007.56,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 361,
+    "journal_id": 138,
+    "account_id": 86,
+    "debit": 2142007.56,
+    "credit": 0,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 362,
+    "journal_id": 138,
+    "account_id": 77,
+    "debit": 0,
+    "credit": 2142007.56,
+    "description": "Bank outflow",
+    "partner": null
+  },
+  {
+    "_id": 363,
+    "journal_id": 139,
+    "account_id": 97,
+    "debit": 2288256.88,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 364,
+    "journal_id": 139,
+    "account_id": 88,
+    "debit": 250820.19,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 365,
+    "journal_id": 139,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 2539077.07,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 366,
+    "journal_id": 140,
+    "account_id": 86,
+    "debit": 2539077.07,
+    "credit": 0,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 367,
+    "journal_id": 140,
+    "account_id": 77,
+    "debit": 0,
+    "credit": 2539077.07,
+    "description": "Bank outflow",
+    "partner": null
+  },
+  {
+    "_id": 368,
+    "journal_id": 141,
+    "account_id": 97,
+    "debit": 1810953.76,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 369,
+    "journal_id": 141,
+    "account_id": 88,
+    "debit": 229450.18,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 370,
+    "journal_id": 141,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 2040403.94,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 371,
+    "journal_id": 142,
+    "account_id": 86,
+    "debit": 2040403.94,
+    "credit": 0,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 372,
+    "journal_id": 142,
+    "account_id": 77,
+    "debit": 0,
+    "credit": 2040403.94,
+    "description": "Bank outflow",
+    "partner": null
+  },
+  {
+    "_id": 373,
+    "journal_id": 143,
+    "account_id": 97,
+    "debit": 1126884.36,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 374,
+    "journal_id": 143,
+    "account_id": 88,
+    "debit": 134381.98,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 375,
+    "journal_id": 143,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 1261266.34,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 376,
+    "journal_id": 144,
+    "account_id": 86,
+    "debit": 1261266.34,
+    "credit": 0,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 377,
+    "journal_id": 144,
+    "account_id": 77,
+    "debit": 0,
+    "credit": 1261266.34,
+    "description": "Bank outflow",
+    "partner": null
+  },
+  {
+    "_id": 378,
+    "journal_id": 145,
+    "account_id": 97,
+    "debit": 581906.36,
+    "credit": 0,
+    "description": "Cost of goods sold",
+    "partner": null
+  },
+  {
+    "_id": 379,
+    "journal_id": 145,
+    "account_id": 88,
+    "debit": 57520.66,
+    "credit": 0,
+    "description": "Input tax",
+    "partner": null
+  },
+  {
+    "_id": 380,
+    "journal_id": 145,
+    "account_id": 86,
+    "debit": 0,
+    "credit": 639427.02,
+    "description": "Vendor payable",
+    "partner": null
+  },
+  {
+    "_id": 381,
+    "journal_id": 146,
+    "account_id": 86,
+    "debit": 639427.02,
+    "credit": 0,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 382,
+    "journal_id": 146,
+    "account_id": 77,
+    "debit": 0,
+    "credit": 639427.02,
+    "description": "Bank outflow",
+    "partner": null
+  },
+  {
+    "_id": 197,
+    "journal_id": 76,
+    "account_id": 79,
+    "debit": 4861080.09,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 198,
+    "journal_id": 76,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 4623681,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 199,
+    "journal_id": 76,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 237399.09,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 200,
+    "journal_id": 77,
+    "account_id": 77,
+    "debit": 4861080.09,
+    "credit": 0,
+    "description": "Bank receipt",
+    "partner": null
+  },
+  {
+    "_id": 201,
+    "journal_id": 77,
+    "account_id": 79,
+    "debit": 0,
+    "credit": 4861080.09,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 202,
+    "journal_id": 78,
+    "account_id": 79,
+    "debit": 4427940.44,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 203,
+    "journal_id": 78,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 3872780,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 204,
+    "journal_id": 78,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 555160.44,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 205,
+    "journal_id": 79,
+    "account_id": 77,
+    "debit": 4427940.44,
+    "credit": 0,
+    "description": "Bank receipt",
+    "partner": null
+  },
+  {
+    "_id": 206,
+    "journal_id": 79,
+    "account_id": 79,
+    "debit": 0,
+    "credit": 4427940.44,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 207,
+    "journal_id": 80,
+    "account_id": 79,
+    "debit": 3068252.7,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 208,
+    "journal_id": 80,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 2658324,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 209,
+    "journal_id": 80,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 409928.7,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 210,
+    "journal_id": 81,
+    "account_id": 79,
+    "debit": 3789979.2,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  },
+  {
+    "_id": 211,
+    "journal_id": 81,
+    "account_id": 94,
+    "debit": 0,
+    "credit": 3316680,
+    "description": "Revenue",
+    "partner": null
+  },
+  {
+    "_id": 212,
+    "journal_id": 81,
+    "account_id": 88,
+    "debit": 0,
+    "credit": 473299.2,
+    "description": "Output tax",
+    "partner": null
+  },
+  {
+    "_id": 213,
+    "journal_id": 82,
+    "account_id": 77,
+    "debit": 1515991.68,
+    "credit": 0,
+    "description": "Bank receipt",
+    "partner": null
+  },
+  {
+    "_id": 214,
+    "journal_id": 82,
+    "account_id": 79,
+    "debit": 0,
+    "credit": 1515991.68,
+    "description": "Settlement",
+    "partner": null
+  },
+  {
+    "_id": 215,
+    "journal_id": 83,
+    "account_id": 79,
+    "debit": 2258134.52,
+    "credit": 0,
+    "description": "Receivable",
+    "partner": null
+  }
+]

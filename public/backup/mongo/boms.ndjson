@@ -1,0 +1,6 @@
+{"_id":7,"code":"BOM-100","name":"Control Relay Pro assembly","product_id":101,"output_qty":1,"version":"1.0","status":"active","created_at":"2026-12-08T15:40:25.928+00:00"}
+{"_id":8,"code":"BOM-101","name":"Circuit Breaker Lite assembly","product_id":124,"output_qty":1,"version":"2.0","status":"active","created_at":"2026-12-08T15:40:26.078+00:00"}
+{"_id":9,"code":"BOM-102","name":"Digital Caliper XL assembly","product_id":147,"output_qty":1,"version":"3.0","status":"active","created_at":"2026-12-08T15:40:26.212+00:00"}
+{"_id":10,"code":"BOM-103","name":"Anti-Rust Coating Max assembly","product_id":120,"output_qty":1,"version":"1.0","status":"active","created_at":"2026-12-08T15:40:26.414+00:00"}
+{"_id":11,"code":"BOM-104","name":"Air Filter Cartridge Pro assembly","product_id":143,"output_qty":1,"version":"2.0","status":"active","created_at":"2026-12-08T15:40:26.644+00:00"}
+{"_id":12,"code":"BOM-105","name":"Torque Wrench HD assembly","product_id":116,"output_qty":1,"version":"3.0","status":"active","created_at":"2026-12-08T15:40:26.829+00:00"}

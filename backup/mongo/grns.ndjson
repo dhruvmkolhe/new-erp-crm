@@ -1,0 +1,7 @@
+{"_id":9,"grn_no":"GRN-2026-00001","po_id":12,"vendor_id":21,"warehouse_id":13,"receipt_date":"2026-12-02","status":"received","notes":"Received in good condition.","created_at":"2026-12-02T08:30:00.000Z"}
+{"_id":10,"grn_no":"GRN-2026-00002","po_id":13,"vendor_id":24,"warehouse_id":14,"receipt_date":"2026-12-03","status":"received","notes":"Received in good condition.","created_at":"2026-12-03T09:41:00.000Z"}
+{"_id":11,"grn_no":"GRN-2026-00003","po_id":14,"vendor_id":27,"warehouse_id":15,"receipt_date":"2026-12-04","status":"received","notes":"Received in good condition.","created_at":"2026-12-04T10:52:00.000Z"}
+{"_id":12,"grn_no":"GRN-2026-00004","po_id":15,"vendor_id":30,"warehouse_id":16,"receipt_date":"2026-12-05","status":"received","notes":"Received in good condition.","created_at":"2026-12-05T12:03:00.000Z"}
+{"_id":13,"grn_no":"GRN-2026-00005","po_id":16,"vendor_id":23,"warehouse_id":17,"receipt_date":"2026-12-07","status":"received","notes":"Received in good condition.","created_at":"2026-12-07T09:14:00.000Z"}
+{"_id":14,"grn_no":"GRN-2026-00006","po_id":17,"vendor_id":26,"warehouse_id":18,"receipt_date":"2026-12-08","status":"received","notes":"Received in good condition.","created_at":"2026-12-08T10:25:00.000Z"}
+{"_id":15,"grn_no":"GRN-2026-00007","po_id":18,"vendor_id":29,"warehouse_id":13,"receipt_date":"2026-12-09","status":"received","notes":"Received in good condition.","created_at":"2026-12-09T10:36:00.000Z"}

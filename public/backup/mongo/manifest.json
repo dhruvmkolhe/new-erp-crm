@@ -1,0 +1,1954 @@
+{
+  "product": "Vertex ERP",
+  "source": "PostgreSQL (Supabase)",
+  "target": "MongoDB",
+  "generated_at": "2026-12-09T06:41:18.780Z",
+  "source_url": "https://erkofuykhxvvyvrsznas.supabase.co",
+  "id_strategy": "_id = original Postgres primary key (numeric)",
+  "date_strategy": "timestamptz/date kept as ISO-8601 strings on export; converted to BSON Date on restore",
+  "numeric_strategy": "numeric/integer columns converted to BSON Double/Int32 on restore",
+  "collections": {
+    "company_settings": {
+      "documents": 1,
+      "array_file": "company_settings.json",
+      "ndjson_file": "company_settings.ndjson",
+      "sha256_json": "881f3b3dc2edff37ade259488f430557adfd7cbd363a6028aab74fab40253c45",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "company_name",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "legal_name",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "tax_id",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "email",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "phone",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "address",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "city",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "country",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "currency",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "currency_symbol",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "accent_color",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "fiscal_year_start",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "manufacturing_enabled",
+          "postgres_type": "boolean",
+          "references": null
+        },
+        {
+          "name": "inventory_method",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "timezone",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        },
+        {
+          "name": "updated_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "licenses": {
+      "documents": 1,
+      "array_file": "licenses.json",
+      "ndjson_file": "licenses.ndjson",
+      "sha256_json": "44368d3bb2ef307e91691ccdc74f8070f02351d31028b43917de79258f71551d",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "encrypted_key",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "company_name",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "seats",
+          "postgres_type": "integer",
+          "references": null
+        },
+        {
+          "name": "expiry",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "issued_at",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "installed_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        },
+        {
+          "name": "activated_by",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "status",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "instance_salt",
+          "postgres_type": "text",
+          "references": null
+        }
+      ]
+    },
+    "app_users": {
+      "documents": 5,
+      "array_file": "app_users.json",
+      "ndjson_file": "app_users.ndjson",
+      "sha256_json": "977ac8a8c08c5a0c7e61d70b0e16ebca0a7f0883f66d0af40648cb9759996569",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "email",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "name",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "role",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "title",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "active",
+          "postgres_type": "boolean",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "warehouses": {
+      "documents": 6,
+      "array_file": "warehouses.json",
+      "ndjson_file": "warehouses.ndjson",
+      "sha256_json": "2ac0022d578d5748a7656c0131178d3322544762a57b387b7d17a6d6f134ad24",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "code",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "name",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "location",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "manager",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "phone",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "capacity",
+          "postgres_type": "integer",
+          "references": null
+        },
+        {
+          "name": "active",
+          "postgres_type": "boolean",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "products": {
+      "documents": 50,
+      "array_file": "products.json",
+      "ndjson_file": "products.ndjson",
+      "sha256_json": "7cd9751d0cbaf10fb35780afbd472b2bad4054a8824576344368455d06edf677",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "sku",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "name",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "description",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "category",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "uom",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "price",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "cost",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "tax_rate",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "reorder_level",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "valuation_method",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "barcode",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "track_batch",
+          "postgres_type": "boolean",
+          "references": null
+        },
+        {
+          "name": "track_serial",
+          "postgres_type": "boolean",
+          "references": null
+        },
+        {
+          "name": "weight",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "active",
+          "postgres_type": "boolean",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "stock_levels": {
+      "documents": 117,
+      "array_file": "stock_levels.json",
+      "ndjson_file": "stock_levels.ndjson",
+      "sha256_json": "80e954124bfadef7cfd2790395ab6049bb9d8cddb1aaaf78118b8234ff8cc53f",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "product_id",
+          "postgres_type": "integer",
+          "references": "products.id"
+        },
+        {
+          "name": "warehouse_id",
+          "postgres_type": "integer",
+          "references": "warehouses.id"
+        },
+        {
+          "name": "quantity",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "reserved",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "updated_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "stock_moves": {
+      "documents": 117,
+      "array_file": "stock_moves.json",
+      "ndjson_file": "stock_moves.ndjson",
+      "sha256_json": "1e3c0cd5de2c2d5725f3d3b4213a51a09aa893b11b596017feb8397c431acd21",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "product_id",
+          "postgres_type": "integer",
+          "references": "products.id"
+        },
+        {
+          "name": "warehouse_id",
+          "postgres_type": "integer",
+          "references": "warehouses.id"
+        },
+        {
+          "name": "to_warehouse_id",
+          "postgres_type": "integer",
+          "references": "warehouses.id"
+        },
+        {
+          "name": "qty",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "move_type",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "ref",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "note",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "batch_no",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "serial_no",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "unit_cost",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "customers": {
+      "documents": 20,
+      "array_file": "customers.json",
+      "ndjson_file": "customers.ndjson",
+      "sha256_json": "11e559c309d2a382e7ca96faa5ea32b4fa6aebbd66a2c302ce1813c40d89cf6a",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "code",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "name",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "email",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "phone",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "city",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "country",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "tax_id",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "credit_limit",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "opening_balance",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "segment",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "owner",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "status",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "vendors": {
+      "documents": 10,
+      "array_file": "vendors.json",
+      "ndjson_file": "vendors.ndjson",
+      "sha256_json": "0375023a5dae54cdff22b32dcaa83d77d6bd140561b520419a80da29363e98be",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "code",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "name",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "email",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "phone",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "address",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "city",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "country",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "tax_id",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "terms",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "rating",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "opening_balance",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "status",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "leads": {
+      "documents": 14,
+      "array_file": "leads.json",
+      "ndjson_file": "leads.ndjson",
+      "sha256_json": "00e62f360ec24b139b530da7e2c3a45b2f0c2a46bd384321328f5f019831a713",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "name",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "company",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "email",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "phone",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "source",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "stage",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "value",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "owner",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "notes",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "quotations": {
+      "documents": 10,
+      "array_file": "quotations.json",
+      "ndjson_file": "quotations.ndjson",
+      "sha256_json": "e7b2358fd4ae2bd26373ecfc505441f8d3fa3b45e03f8294824c8b33e5ffb8f5",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "quote_no",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "customer_id",
+          "postgres_type": "integer",
+          "references": "customers.id"
+        },
+        {
+          "name": "issue_date",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "valid_until",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "status",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "subtotal",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "tax",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "total",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "currency",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "owner",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "notes",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "quotation_items": {
+      "documents": 28,
+      "array_file": "quotation_items.json",
+      "ndjson_file": "quotation_items.ndjson",
+      "sha256_json": "86798049e3887696f23557a9dd219c8db87a22232b3c73d8e1b9792ee5c2fceb",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "quotation_id",
+          "postgres_type": "integer",
+          "references": "quotations.id"
+        },
+        {
+          "name": "product_id",
+          "postgres_type": "integer",
+          "references": "products.id"
+        },
+        {
+          "name": "qty",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "rate",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "tax_rate",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "amount",
+          "postgres_type": "numeric",
+          "references": null
+        }
+      ]
+    },
+    "sales_orders": {
+      "documents": 12,
+      "array_file": "sales_orders.json",
+      "ndjson_file": "sales_orders.ndjson",
+      "sha256_json": "ee31e0a104e267c55c3058cbb95e7202e148749262324461491c44fdbd836b0b",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "order_no",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "customer_id",
+          "postgres_type": "integer",
+          "references": "customers.id"
+        },
+        {
+          "name": "quotation_id",
+          "postgres_type": "integer",
+          "references": "quotations.id"
+        },
+        {
+          "name": "order_date",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "delivery_date",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "status",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "subtotal",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "tax",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "total",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "warehouse_id",
+          "postgres_type": "integer",
+          "references": "warehouses.id"
+        },
+        {
+          "name": "owner",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "notes",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "sales_order_items": {
+      "documents": 38,
+      "array_file": "sales_order_items.json",
+      "ndjson_file": "sales_order_items.ndjson",
+      "sha256_json": "01e507d92ff2fe2980531c3af5be9c6e26d803d608c6b63cc9d50c2db9b0e23c",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "order_id",
+          "postgres_type": "integer",
+          "references": "sales_orders.id"
+        },
+        {
+          "name": "product_id",
+          "postgres_type": "integer",
+          "references": "products.id"
+        },
+        {
+          "name": "qty",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "rate",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "tax_rate",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "amount",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "delivered_qty",
+          "postgres_type": "numeric",
+          "references": null
+        }
+      ]
+    },
+    "invoices": {
+      "documents": 24,
+      "array_file": "invoices.json",
+      "ndjson_file": "invoices.ndjson",
+      "sha256_json": "10794320af812fc6bbaa11659e847cc6c4a162d9d7dc0518c52f6260e18972ec",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "invoice_no",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "customer_id",
+          "postgres_type": "integer",
+          "references": "customers.id"
+        },
+        {
+          "name": "sales_order_id",
+          "postgres_type": "integer",
+          "references": "sales_orders.id"
+        },
+        {
+          "name": "invoice_date",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "due_date",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "status",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "subtotal",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "tax",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "total",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "paid",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "method",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "currency",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "notes",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "invoice_items": {
+      "documents": 64,
+      "array_file": "invoice_items.json",
+      "ndjson_file": "invoice_items.ndjson",
+      "sha256_json": "8bc35fea9ea51e45521b30fc0dbc878b4fdb5a970ee9743018cd95afaff4a787",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "invoice_id",
+          "postgres_type": "integer",
+          "references": "invoices.id"
+        },
+        {
+          "name": "product_id",
+          "postgres_type": "integer",
+          "references": "products.id"
+        },
+        {
+          "name": "description",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "qty",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "rate",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "tax_rate",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "amount",
+          "postgres_type": "numeric",
+          "references": null
+        }
+      ]
+    },
+    "purchase_orders": {
+      "documents": 9,
+      "array_file": "purchase_orders.json",
+      "ndjson_file": "purchase_orders.ndjson",
+      "sha256_json": "c0f9c8f1afa2aaa5ab0e5112e22ae80665f002feb3b3a426288eb00616880b24",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "po_no",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "vendor_id",
+          "postgres_type": "integer",
+          "references": "vendors.id"
+        },
+        {
+          "name": "order_date",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "expected_date",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "status",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "subtotal",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "tax",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "total",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "warehouse_id",
+          "postgres_type": "integer",
+          "references": "warehouses.id"
+        },
+        {
+          "name": "notes",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "po_items": {
+      "documents": 26,
+      "array_file": "po_items.json",
+      "ndjson_file": "po_items.ndjson",
+      "sha256_json": "f0ad1764a2db08a668d123529999379ef2b84452f4a6e9d194edaaafd445a6dc",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "po_id",
+          "postgres_type": "integer",
+          "references": "purchase_orders.id"
+        },
+        {
+          "name": "product_id",
+          "postgres_type": "integer",
+          "references": "products.id"
+        },
+        {
+          "name": "qty",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "received_qty",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "rate",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "tax_rate",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "amount",
+          "postgres_type": "numeric",
+          "references": null
+        }
+      ]
+    },
+    "grns": {
+      "documents": 7,
+      "array_file": "grns.json",
+      "ndjson_file": "grns.ndjson",
+      "sha256_json": "f53926865b076c285927665bd6de9618ed1102ded231535be63354cc1bc7e83a",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "grn_no",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "po_id",
+          "postgres_type": "integer",
+          "references": "purchase_orders.id"
+        },
+        {
+          "name": "vendor_id",
+          "postgres_type": "integer",
+          "references": "vendors.id"
+        },
+        {
+          "name": "warehouse_id",
+          "postgres_type": "integer",
+          "references": "warehouses.id"
+        },
+        {
+          "name": "receipt_date",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "status",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "notes",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "grn_items": {
+      "documents": 19,
+      "array_file": "grn_items.json",
+      "ndjson_file": "grn_items.ndjson",
+      "sha256_json": "e36a9ac5577cbb3bf07997f4cff854d5d3da7d4e1dd8f17effd53ed9c09c16fe",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "grn_id",
+          "postgres_type": "integer",
+          "references": "grns.id"
+        },
+        {
+          "name": "product_id",
+          "postgres_type": "integer",
+          "references": "products.id"
+        },
+        {
+          "name": "qty_received",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "rate",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "batch_no",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "mfg_date",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "expiry_date",
+          "postgres_type": "date",
+          "references": null
+        }
+      ]
+    },
+    "vendor_bills": {
+      "documents": 20,
+      "array_file": "vendor_bills.json",
+      "ndjson_file": "vendor_bills.ndjson",
+      "sha256_json": "346ae8a1b2a0726f957b473fdf60f2fb2961ebd6f9371b2b002bf91b2c378596",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "bill_no",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "vendor_id",
+          "postgres_type": "integer",
+          "references": "vendors.id"
+        },
+        {
+          "name": "po_id",
+          "postgres_type": "integer",
+          "references": "purchase_orders.id"
+        },
+        {
+          "name": "bill_date",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "due_date",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "status",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "subtotal",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "tax",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "total",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "paid",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "category",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "notes",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "accounts": {
+      "documents": 38,
+      "array_file": "accounts.json",
+      "ndjson_file": "accounts.ndjson",
+      "sha256_json": "6caae87c5ea8365db5ad624dd25dad9aa6b69f8f25c86aca3a9baa698621da96",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "code",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "name",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "type",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "group_name",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "is_system",
+          "postgres_type": "boolean",
+          "references": null
+        },
+        {
+          "name": "active",
+          "postgres_type": "boolean",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "journal_entries": {
+      "documents": 71,
+      "array_file": "journal_entries.json",
+      "ndjson_file": "journal_entries.ndjson",
+      "sha256_json": "530857f2a5f2f4e66ca35e900bcd239aed8a37cf187461d7e2b634c0e8937ec3",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "journal_no",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "entry_date",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "description",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "reference",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "status",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "source",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "created_by",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        },
+        {
+          "name": "posted_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "journal_lines": {
+      "documents": 186,
+      "array_file": "journal_lines.json",
+      "ndjson_file": "journal_lines.ndjson",
+      "sha256_json": "a67e6a39a919bbf5b3a443bef8b5a660c62c01a4fa1d5da2c1d7595efbdec3a9",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "journal_id",
+          "postgres_type": "integer",
+          "references": "journal_entries.id"
+        },
+        {
+          "name": "account_id",
+          "postgres_type": "integer",
+          "references": "accounts.id"
+        },
+        {
+          "name": "debit",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "credit",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "description",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "partner",
+          "postgres_type": "text",
+          "references": null
+        }
+      ]
+    },
+    "employees": {
+      "documents": 24,
+      "array_file": "employees.json",
+      "ndjson_file": "employees.ndjson",
+      "sha256_json": "d06ad470a515bf9e8a5231435986971bbca5e3c55cc8ca85415bf9007591272b",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "code",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "name",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "email",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "phone",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "department",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "designation",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "date_joined",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "salary",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "status",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "manager",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "address",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "gender",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "attendance": {
+      "documents": 288,
+      "array_file": "attendance.json",
+      "ndjson_file": "attendance.ndjson",
+      "sha256_json": "f65e027b464bd90b3fc4bbc9c1fffb92ebc4e7ec7e8d8a6e98343a7d7ed51d82",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "employee_id",
+          "postgres_type": "integer",
+          "references": "employees.id"
+        },
+        {
+          "name": "work_date",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "status",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "check_in",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "check_out",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "hours",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "notes",
+          "postgres_type": "text",
+          "references": null
+        }
+      ]
+    },
+    "leave_requests": {
+      "documents": 16,
+      "array_file": "leave_requests.json",
+      "ndjson_file": "leave_requests.ndjson",
+      "sha256_json": "3458c4fed54bd4221ede322f28f9ba1b720312fbf662de40db5170842db1c06b",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "employee_id",
+          "postgres_type": "integer",
+          "references": "employees.id"
+        },
+        {
+          "name": "leave_type",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "start_date",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "end_date",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "days",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "status",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "reason",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "applied_on",
+          "postgres_type": "date",
+          "references": null
+        }
+      ]
+    },
+    "payroll_slips": {
+      "documents": 48,
+      "array_file": "payroll_slips.json",
+      "ndjson_file": "payroll_slips.ndjson",
+      "sha256_json": "2b191e1ef7e61ec2f6a35de79f271093ac557230d2e6825a644fde4ba88e6dc1",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "employee_id",
+          "postgres_type": "integer",
+          "references": "employees.id"
+        },
+        {
+          "name": "period",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "basic",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "hra",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "allowances",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "deductions",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "tax",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "net",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "status",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "paid_on",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "boms": {
+      "documents": 6,
+      "array_file": "boms.json",
+      "ndjson_file": "boms.ndjson",
+      "sha256_json": "ecc74c035e13c9923461bc00ba48731e6ba4433bd41f685e12af5e880a3c1e55",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "code",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "name",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "product_id",
+          "postgres_type": "integer",
+          "references": "products.id"
+        },
+        {
+          "name": "output_qty",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "version",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "status",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "bom_items": {
+      "documents": 13,
+      "array_file": "bom_items.json",
+      "ndjson_file": "bom_items.ndjson",
+      "sha256_json": "87df15a690f4923c5e0b77a2b4f57d655e2825f78b095e3a34f22c9d87a9ca30",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "bom_id",
+          "postgres_type": "integer",
+          "references": "boms.id"
+        },
+        {
+          "name": "product_id",
+          "postgres_type": "integer",
+          "references": "products.id"
+        },
+        {
+          "name": "qty",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "unit_cost",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "scrap_pct",
+          "postgres_type": "numeric",
+          "references": null
+        }
+      ]
+    },
+    "work_orders": {
+      "documents": 8,
+      "array_file": "work_orders.json",
+      "ndjson_file": "work_orders.ndjson",
+      "sha256_json": "c46decca81461c5ec632fe193b61bdf2ac7388718b4f2a38c9640951aa861785",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "wo_no",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "bom_id",
+          "postgres_type": "integer",
+          "references": "boms.id"
+        },
+        {
+          "name": "product_id",
+          "postgres_type": "integer",
+          "references": "products.id"
+        },
+        {
+          "name": "warehouse_id",
+          "postgres_type": "integer",
+          "references": "warehouses.id"
+        },
+        {
+          "name": "qty",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "produced_qty",
+          "postgres_type": "numeric",
+          "references": null
+        },
+        {
+          "name": "status",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "planned_start",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "planned_end",
+          "postgres_type": "date",
+          "references": null
+        },
+        {
+          "name": "actual_start",
+          "postgres_type": "timestamptz",
+          "references": null
+        },
+        {
+          "name": "actual_end",
+          "postgres_type": "timestamptz",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    },
+    "audit_log": {
+      "documents": 46,
+      "array_file": "audit_log.json",
+      "ndjson_file": "audit_log.ndjson",
+      "sha256_json": "1009cb6926e723dace476a8147f79743e9fd947966b47eec3c946689fd1d23eb",
+      "columns": [
+        {
+          "name": "id",
+          "postgres_type": "serial",
+          "references": null
+        },
+        {
+          "name": "module",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "entity",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "entity_id",
+          "postgres_type": "integer",
+          "references": null
+        },
+        {
+          "name": "action",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "user_email",
+          "postgres_type": "text",
+          "references": null
+        },
+        {
+          "name": "details",
+          "postgres_type": "jsonb",
+          "references": null
+        },
+        {
+          "name": "created_at",
+          "postgres_type": "timestamptz",
+          "references": null
+        }
+      ]
+    }
+  },
+  "total_documents": 1342
+}

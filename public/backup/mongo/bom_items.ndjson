@@ -1,0 +1,13 @@
+{"_id":14,"bom_id":7,"product_id":118,"qty":5,"unit_cost":82,"scrap_pct":2}
+{"_id":15,"bom_id":7,"product_id":135,"qty":8,"unit_cost":18,"scrap_pct":0}
+{"_id":16,"bom_id":8,"product_id":132,"qty":2,"unit_cost":312,"scrap_pct":4}
+{"_id":17,"bom_id":8,"product_id":149,"qty":4,"unit_cost":274,"scrap_pct":0}
+{"_id":18,"bom_id":9,"product_id":113,"qty":8,"unit_cost":292,"scrap_pct":0}
+{"_id":19,"bom_id":9,"product_id":130,"qty":3,"unit_cost":188,"scrap_pct":0}
+{"_id":20,"bom_id":10,"product_id":144,"qty":7,"unit_cost":170,"scrap_pct":4}
+{"_id":21,"bom_id":10,"product_id":111,"qty":1,"unit_cost":26,"scrap_pct":0}
+{"_id":22,"bom_id":10,"product_id":128,"qty":4,"unit_cost":250,"scrap_pct":0}
+{"_id":23,"bom_id":11,"product_id":125,"qty":2,"unit_cost":472,"scrap_pct":3}
+{"_id":24,"bom_id":11,"product_id":142,"qty":4,"unit_cost":244,"scrap_pct":3}
+{"_id":25,"bom_id":12,"product_id":106,"qty":2,"unit_cost":268,"scrap_pct":2}
+{"_id":26,"bom_id":12,"product_id":123,"qty":4,"unit_cost":70,"scrap_pct":3}

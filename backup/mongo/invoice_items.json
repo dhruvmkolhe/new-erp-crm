@@ -1,0 +1,642 @@
+[
+  {
+    "_id": 67,
+    "invoice_id": 26,
+    "product_id": 101,
+    "description": "Control Relay Pro",
+    "qty": 8,
+    "rate": 5976,
+    "tax_rate": 18,
+    "amount": 47808
+  },
+  {
+    "_id": 68,
+    "invoice_id": 26,
+    "product_id": 104,
+    "description": "Ball Bearing Set HD",
+    "qty": 69,
+    "rate": 66317,
+    "tax_rate": 5,
+    "amount": 4575873
+  },
+  {
+    "_id": 69,
+    "invoice_id": 27,
+    "product_id": 114,
+    "description": "Spindle Assembly Max",
+    "qty": 48,
+    "rate": 12284,
+    "tax_rate": 5,
+    "amount": 589632
+  },
+  {
+    "_id": 70,
+    "invoice_id": 27,
+    "product_id": 117,
+    "description": "Digital Caliper XL",
+    "qty": 64,
+    "rate": 27307,
+    "tax_rate": 18,
+    "amount": 1747648
+  },
+  {
+    "_id": 71,
+    "invoice_id": 27,
+    "product_id": 120,
+    "description": "Anti-Rust Coating Max",
+    "qty": 38,
+    "rate": 28635,
+    "tax_rate": 12,
+    "amount": 1088130
+  },
+  {
+    "_id": 72,
+    "invoice_id": 27,
+    "product_id": 123,
+    "description": "Conveyor Roller XL",
+    "qty": 49,
+    "rate": 9130,
+    "tax_rate": 18,
+    "amount": 447370
+  },
+  {
+    "_id": 73,
+    "invoice_id": 28,
+    "product_id": 127,
+    "description": "Pneumatic Fitting Series X",
+    "qty": 31,
+    "rate": 48887,
+    "tax_rate": 18,
+    "amount": 1515497
+  },
+  {
+    "_id": 74,
+    "invoice_id": 28,
+    "product_id": 130,
+    "description": "Proximity Switch Lite",
+    "qty": 49,
+    "rate": 23323,
+    "tax_rate": 12,
+    "amount": 1142827
+  },
+  {
+    "_id": 75,
+    "invoice_id": 29,
+    "product_id": 140,
+    "description": "Steel Pallet HD",
+    "qty": 46,
+    "rate": 44820,
+    "tax_rate": 12,
+    "amount": 2061720
+  },
+  {
+    "_id": 76,
+    "invoice_id": 29,
+    "product_id": 143,
+    "description": "Air Filter Cartridge Pro",
+    "qty": 28,
+    "rate": 44820,
+    "tax_rate": 18,
+    "amount": 1254960
+  },
+  {
+    "_id": 77,
+    "invoice_id": 30,
+    "product_id": 103,
+    "description": "Linear Actuator Series X",
+    "qty": 28,
+    "rate": 27473,
+    "tax_rate": 18,
+    "amount": 769244
+  },
+  {
+    "_id": 78,
+    "invoice_id": 30,
+    "product_id": 106,
+    "description": "Safety Guard Panel Lite",
+    "qty": 30,
+    "rate": 30959,
+    "tax_rate": 18,
+    "amount": 928770
+  },
+  {
+    "_id": 79,
+    "invoice_id": 30,
+    "product_id": 109,
+    "description": "Stretch Film Roll Series X",
+    "qty": 10,
+    "rate": 24236,
+    "tax_rate": 5,
+    "amount": 242360
+  },
+  {
+    "_id": 80,
+    "invoice_id": 31,
+    "product_id": 116,
+    "description": "Torque Wrench HD",
+    "qty": 5,
+    "rate": 39342,
+    "tax_rate": 18,
+    "amount": 196710
+  },
+  {
+    "_id": 81,
+    "invoice_id": 31,
+    "product_id": 119,
+    "description": "Industrial Solvent Pro",
+    "qty": 17,
+    "rate": 12533,
+    "tax_rate": 5,
+    "amount": 213061
+  },
+  {
+    "_id": 82,
+    "invoice_id": 32,
+    "product_id": 129,
+    "description": "Frequency Converter XL",
+    "qty": 7,
+    "rate": 22825,
+    "tax_rate": 5,
+    "amount": 159775
+  },
+  {
+    "_id": 83,
+    "invoice_id": 32,
+    "product_id": 132,
+    "description": "Photoelectric Sensor Max",
+    "qty": 58,
+    "rate": 47061,
+    "tax_rate": 18,
+    "amount": 2729538
+  },
+  {
+    "_id": 84,
+    "invoice_id": 33,
+    "product_id": 142,
+    "description": "Coolant Concentrate Lite",
+    "qty": 36,
+    "rate": 34196,
+    "tax_rate": 18,
+    "amount": 1231056
+  },
+  {
+    "_id": 85,
+    "invoice_id": 33,
+    "product_id": 145,
+    "description": "Hydraulic Press Series X",
+    "qty": 8,
+    "rate": 33200,
+    "tax_rate": 12,
+    "amount": 265600
+  },
+  {
+    "_id": 86,
+    "invoice_id": 33,
+    "product_id": 148,
+    "description": "Carbide Insert Lite",
+    "qty": 20,
+    "rate": 30627,
+    "tax_rate": 18,
+    "amount": 612540
+  },
+  {
+    "_id": 87,
+    "invoice_id": 34,
+    "product_id": 105,
+    "description": "Timing Belt XL",
+    "qty": 43,
+    "rate": 37184,
+    "tax_rate": 12,
+    "amount": 1598912
+  },
+  {
+    "_id": 88,
+    "invoice_id": 34,
+    "product_id": 108,
+    "description": "Reinforced Carton Max",
+    "qty": 47,
+    "rate": 52871,
+    "tax_rate": 18,
+    "amount": 2484937
+  },
+  {
+    "_id": 89,
+    "invoice_id": 34,
+    "product_id": 111,
+    "description": "Hydraulic Oil XL",
+    "qty": 33,
+    "rate": 3320,
+    "tax_rate": 18,
+    "amount": 109560
+  },
+  {
+    "_id": 90,
+    "invoice_id": 34,
+    "product_id": 114,
+    "description": "Spindle Assembly Max",
+    "qty": 24,
+    "rate": 12284,
+    "tax_rate": 5,
+    "amount": 294816
+  },
+  {
+    "_id": 91,
+    "invoice_id": 35,
+    "product_id": 118,
+    "description": "Carbide Insert Lite",
+    "qty": 61,
+    "rate": 11786,
+    "tax_rate": 18,
+    "amount": 718946
+  },
+  {
+    "_id": 92,
+    "invoice_id": 35,
+    "product_id": 121,
+    "description": "Pallet Racking Bay Series X",
+    "qty": 7,
+    "rate": 45484,
+    "tax_rate": 18,
+    "amount": 318388
+  },
+  {
+    "_id": 93,
+    "invoice_id": 36,
+    "product_id": 131,
+    "description": "Control Relay Pro",
+    "qty": 26,
+    "rate": 50132,
+    "tax_rate": 18,
+    "amount": 1303432
+  },
+  {
+    "_id": 94,
+    "invoice_id": 36,
+    "product_id": 134,
+    "description": "Ball Bearing Set HD",
+    "qty": 36,
+    "rate": 32951,
+    "tax_rate": 5,
+    "amount": 1186236
+  },
+  {
+    "_id": 95,
+    "invoice_id": 37,
+    "product_id": 144,
+    "description": "Spindle Assembly Max",
+    "qty": 12,
+    "rate": 20418,
+    "tax_rate": 5,
+    "amount": 245016
+  },
+  {
+    "_id": 96,
+    "invoice_id": 37,
+    "product_id": 147,
+    "description": "Digital Caliper XL",
+    "qty": 43,
+    "rate": 33449,
+    "tax_rate": 18,
+    "amount": 1438307
+  },
+  {
+    "_id": 97,
+    "invoice_id": 37,
+    "product_id": 150,
+    "description": "Anti-Rust Coating Max",
+    "qty": 49,
+    "rate": 2241,
+    "tax_rate": 12,
+    "amount": 109809
+  },
+  {
+    "_id": 98,
+    "invoice_id": 38,
+    "product_id": 107,
+    "description": "Cut-resistant Glove Pro",
+    "qty": 62,
+    "rate": 29714,
+    "tax_rate": 18,
+    "amount": 1842268
+  },
+  {
+    "_id": 99,
+    "invoice_id": 38,
+    "product_id": 110,
+    "description": "Steel Pallet HD",
+    "qty": 11,
+    "rate": 12035,
+    "tax_rate": 12,
+    "amount": 132385
+  },
+  {
+    "_id": 100,
+    "invoice_id": 38,
+    "product_id": 113,
+    "description": "Air Filter Cartridge Pro",
+    "qty": 53,
+    "rate": 34860,
+    "tax_rate": 18,
+    "amount": 1847580
+  },
+  {
+    "_id": 101,
+    "invoice_id": 39,
+    "product_id": 120,
+    "description": "Anti-Rust Coating Max",
+    "qty": 20,
+    "rate": 28635,
+    "tax_rate": 12,
+    "amount": 572700
+  },
+  {
+    "_id": 102,
+    "invoice_id": 39,
+    "product_id": 123,
+    "description": "Conveyor Roller XL",
+    "qty": 5,
+    "rate": 9130,
+    "tax_rate": 18,
+    "amount": 45650
+  },
+  {
+    "_id": 103,
+    "invoice_id": 39,
+    "product_id": 126,
+    "description": "Silicone Gasket Max",
+    "qty": 5,
+    "rate": 23987,
+    "tax_rate": 18,
+    "amount": 119935
+  },
+  {
+    "_id": 104,
+    "invoice_id": 39,
+    "product_id": 129,
+    "description": "Frequency Converter XL",
+    "qty": 44,
+    "rate": 22825,
+    "tax_rate": 5,
+    "amount": 1004300
+  },
+  {
+    "_id": 105,
+    "invoice_id": 40,
+    "product_id": 115,
+    "description": "Hydraulic Press Series X",
+    "qty": 10,
+    "rate": 27888,
+    "tax_rate": 12,
+    "amount": 278880
+  },
+  {
+    "_id": 106,
+    "invoice_id": 40,
+    "product_id": 128,
+    "description": "Servo Motor HD",
+    "qty": 15,
+    "rate": 30876,
+    "tax_rate": 18,
+    "amount": 463140
+  },
+  {
+    "_id": 107,
+    "invoice_id": 40,
+    "product_id": 141,
+    "description": "Hydraulic Oil XL",
+    "qty": 20,
+    "rate": 54863,
+    "tax_rate": 18,
+    "amount": 1097260
+  },
+  {
+    "_id": 108,
+    "invoice_id": 41,
+    "product_id": 136,
+    "description": "Safety Guard Panel Lite",
+    "qty": 13,
+    "rate": 5976,
+    "tax_rate": 18,
+    "amount": 77688
+  },
+  {
+    "_id": 109,
+    "invoice_id": 41,
+    "product_id": 149,
+    "description": "Industrial Solvent Pro",
+    "qty": 18,
+    "rate": 39923,
+    "tax_rate": 5,
+    "amount": 718614
+  },
+  {
+    "_id": 110,
+    "invoice_id": 42,
+    "product_id": 107,
+    "description": "Cut-resistant Glove Pro",
+    "qty": 16,
+    "rate": 29714,
+    "tax_rate": 18,
+    "amount": 475424
+  },
+  {
+    "_id": 111,
+    "invoice_id": 42,
+    "product_id": 120,
+    "description": "Anti-Rust Coating Max",
+    "qty": 21,
+    "rate": 28635,
+    "tax_rate": 12,
+    "amount": 601335
+  },
+  {
+    "_id": 112,
+    "invoice_id": 42,
+    "product_id": 133,
+    "description": "Linear Actuator Series X",
+    "qty": 26,
+    "rate": 40421,
+    "tax_rate": 18,
+    "amount": 1050946
+  },
+  {
+    "_id": 113,
+    "invoice_id": 43,
+    "product_id": 129,
+    "description": "Frequency Converter XL",
+    "qty": 19,
+    "rate": 22825,
+    "tax_rate": 5,
+    "amount": 433675
+  },
+  {
+    "_id": 114,
+    "invoice_id": 43,
+    "product_id": 142,
+    "description": "Coolant Concentrate Lite",
+    "qty": 24,
+    "rate": 34196,
+    "tax_rate": 18,
+    "amount": 820704
+  },
+  {
+    "_id": 115,
+    "invoice_id": 43,
+    "product_id": 105,
+    "description": "Timing Belt XL",
+    "qty": 29,
+    "rate": 37184,
+    "tax_rate": 12,
+    "amount": 1078336
+  },
+  {
+    "_id": 116,
+    "invoice_id": 44,
+    "product_id": 101,
+    "description": "Control Relay Pro",
+    "qty": 22,
+    "rate": 5976,
+    "tax_rate": 18,
+    "amount": 131472
+  },
+  {
+    "_id": 117,
+    "invoice_id": 44,
+    "product_id": 114,
+    "description": "Spindle Assembly Max",
+    "qty": 27,
+    "rate": 12284,
+    "tax_rate": 5,
+    "amount": 331668
+  },
+  {
+    "_id": 118,
+    "invoice_id": 45,
+    "product_id": 123,
+    "description": "Conveyor Roller XL",
+    "qty": 25,
+    "rate": 9130,
+    "tax_rate": 18,
+    "amount": 228250
+  },
+  {
+    "_id": 119,
+    "invoice_id": 45,
+    "product_id": 136,
+    "description": "Safety Guard Panel Lite",
+    "qty": 30,
+    "rate": 5976,
+    "tax_rate": 18,
+    "amount": 179280
+  },
+  {
+    "_id": 120,
+    "invoice_id": 45,
+    "product_id": 149,
+    "description": "Industrial Solvent Pro",
+    "qty": 35,
+    "rate": 39923,
+    "tax_rate": 5,
+    "amount": 1397305
+  },
+  {
+    "_id": 121,
+    "invoice_id": 46,
+    "product_id": 126,
+    "description": "Silicone Gasket Max",
+    "qty": 11,
+    "rate": 23987,
+    "tax_rate": 18,
+    "amount": 263857
+  },
+  {
+    "_id": 122,
+    "invoice_id": 46,
+    "product_id": 139,
+    "description": "Stretch Film Roll Series X",
+    "qty": 16,
+    "rate": 45982,
+    "tax_rate": 5,
+    "amount": 735712
+  },
+  {
+    "_id": 123,
+    "invoice_id": 47,
+    "product_id": 148,
+    "description": "Carbide Insert Lite",
+    "qty": 14,
+    "rate": 30627,
+    "tax_rate": 18,
+    "amount": 428778
+  },
+  {
+    "_id": 124,
+    "invoice_id": 47,
+    "product_id": 111,
+    "description": "Hydraulic Oil XL",
+    "qty": 19,
+    "rate": 3320,
+    "tax_rate": 18,
+    "amount": 63080
+  },
+  {
+    "_id": 125,
+    "invoice_id": 47,
+    "product_id": 124,
+    "description": "Circuit Breaker Lite",
+    "qty": 24,
+    "rate": 12450,
+    "tax_rate": 5,
+    "amount": 298800
+  },
+  {
+    "_id": 126,
+    "invoice_id": 48,
+    "product_id": 120,
+    "description": "Anti-Rust Coating Max",
+    "qty": 17,
+    "rate": 28635,
+    "tax_rate": 12,
+    "amount": 486795
+  },
+  {
+    "_id": 127,
+    "invoice_id": 48,
+    "product_id": 133,
+    "description": "Linear Actuator Series X",
+    "qty": 22,
+    "rate": 40421,
+    "tax_rate": 18,
+    "amount": 889262
+  },
+  {
+    "_id": 128,
+    "invoice_id": 49,
+    "product_id": 142,
+    "description": "Coolant Concentrate Lite",
+    "qty": 20,
+    "rate": 34196,
+    "tax_rate": 18,
+    "amount": 683920
+  },
+  {
+    "_id": 129,
+    "invoice_id": 49,
+    "product_id": 105,
+    "description": "Timing Belt XL",
+    "qty": 25,
+    "rate": 37184,
+    "tax_rate": 12,
+    "amount": 929600
+  },
+  {
+    "_id": 130,
+    "invoice_id": 49,
+    "product_id": 118,
+    "description": "Carbide Insert Lite",
+    "qty": 30,
+    "rate": 11786,
+    "tax_rate": 18,
+    "amount": 353580
+  }
+]
